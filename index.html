@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subalakshmi | Portfolio - Technical Trainer & Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Subalakshmi, a dedicated Technical Trainer and Computer Science graduate specializing in Python, Full Stack Development, MERN Stack, and Digital Marketing.">
+    <meta name="keywords"
+        content="Subalakshmi, Portfolio, Technical Trainer, Full Stack Developer, MERN Stack, Python, Web Development, Sethu Institute of Technology">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <!-- <div class="loader-container" id="loader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div> -->
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                Subalakshmi<span>.</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <!-- <li class="nav-item"><a href="#services" class="nav-link">Services</a></li> -->
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- Mobile Menu Hamburger -->
+                <button class="hamburger" id="hamburger-menu" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section parallax-container">
+            <div class="parallax-bg" id="parallax-bg"></div>
+            <!-- Floating Skill Icons in Background -->
+            <div class="floating-icon icon-1"><i class="fab fa-python"></i></div>
+            <div class="floating-icon icon-2"><i class="fab fa-js-square"></i></div>
+            <div class="floating-icon icon-3"><i class="fab fa-react"></i></div>
+            <div class="floating-icon icon-4"><i class="fab fa-node-js"></i></div>
+            <div class="floating-icon icon-5"><i class="fas fa-database"></i></div>
+            <div class="floating-icon icon-6"><i class="fab fa-html5"></i></div>
+
+            <div class="container hero-content">
+                <div class="hero-text-area">
+                    <h5 class="hero-subtitle scroll-reveal" data-reveal="fade-in">Welcome to my space</h5>
+                    <h1 class="hero-title scroll-reveal" data-reveal="slide-left">Hi, I'm <span
+                            class="gradient-text">Subalakshmi</span></h1>
+                    <h2 class="hero-typing scroll-reveal" data-reveal="fade-in">
+                        I am a <span class="typing-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-desc scroll-reveal" data-reveal="slide-right">
+                        A dedicated Technical Trainer with 1+ years of experience helping students transition into
+                        skilled programmers and full-stack developers.
+                    </p>
+                    <div class="hero-btns scroll-reveal" data-reveal="fade-in">
+                        <a href="#contact" class="btn btn-primary ripple-btn">Get In Touch</a>
+                        <a href="#about" class="btn btn-secondary ripple-btn">About Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-area scroll-reveal" data-reveal="zoom-in">
+                    <div class="hero-blob">
+                        <!-- Custom CSS Animated Blob -->
+                        <div class="blob-inner">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About & Stats Section -->
+        <section id="about" class="about-section container">
+            <h2 class="section-title scroll-reveal" data-reveal="slide-left">About Me</h2>
+            <div class="about-grid">
+                <div class="about-content scroll-reveal" data-reveal="slide-right">
+                    <h3>Technical Trainer & Computer Science Graduate</h3>
+                    <p>
+                        I graduated in <strong>Computer Science and Engineering</strong> from <strong>Sethu Institute of
+                            Technology</strong>. With a strong academic background and a passion for technology, I
+                        stepped into the professional arena as a Technical Trainer.
+                    </p>
+                    <p>
+                        For the past year at <strong>Innoware</strong>, I have guided hundreds of students in learning
+                        programming languages, developing responsive frontends, building backend APIs, and mastering web
+                        technologies. I believe in project-based learning and mentoring students to build real-world
+                        applications.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Degree:</span>
+                            <span class="info-val">B.E. Computer Science</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Experience:</span>
+                            <span class="info-val">1 Year (Innoware)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-val">subalakshmivj@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Role:</span>
+                            <span class="info-val">Technical Trainer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Counters Container -->
+                <div class="stats-grid scroll-reveal" data-reveal="zoom-in">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="stat-count" data-target="1">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-count" data-target="100">0</div>
+                        <div class="stat-label">Students Trained</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-count" data-target="50">0</div>
+                        <div class="stat-label">Projects Guided</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                        <div class="stat-count" data-target="100">0</div>
+                        <div class="stat-label">Passion (%)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title scroll-reveal" data-reveal="slide-left">Technical Expertise</h2>
+
+                <div class="skills-grid">
+                    <!-- Circular Skill Charts (Programming Languages) -->
+                    <div class="skills-column scroll-reveal" data-reveal="slide-right">
+                        <h3>Core Technologies</h3>
+                        <div class="circular-skills-container">
+                            <!-- Circular Progress 1 -->
+                            <div class="circular-skill" data-percent="90">
+                                <div class="circle-outer">
+                                    <svg>
+                                        <circle cx="65" cy="65" r="55" stroke-linecap="round"></circle>
+                                    </svg>
+                                    <div class="circle-inner">
+                                        <div class="percent-number">90%</div>
+                                    </div>
+                                </div>
+                                <span class="skill-name">Python</span>
+                            </div>
+
+                            <!-- Circular Progress 2 -->
+                            <div class="circular-skill" data-percent="85">
+                                <div class="circle-outer">
+                                    <svg>
+                                        <circle cx="65" cy="65" r="55" stroke-linecap="round"></circle>
+                                    </svg>
+                                    <div class="circle-inner">
+                                        <div class="percent-number">85%</div>
+                                    </div>
+                                </div>
+                                <span class="skill-name">JavaScript</span>
+                            </div>
+
+                            <!-- Circular Progress 3 -->
+                            <div class="circular-skill" data-percent="80">
+                                <div class="circle-outer">
+                                    <svg>
+                                        <circle cx="65" cy="65" r="55" stroke-linecap="round"></circle>
+                                    </svg>
+                                    <div class="circle-inner">
+                                        <div class="percent-number">80%</div>
+                                    </div>
+                                </div>
+                                <span class="skill-name">React.js</span>
+                            </div>
+
+                            <!-- Circular Progress 4 -->
+                            <div class="circular-skill" data-percent="75">
+                                <div class="circle-outer">
+                                    <svg>
+                                        <circle cx="65" cy="65" r="55" stroke-linecap="round"></circle>
+                                    </svg>
+                                    <div class="circle-inner">
+                                        <div class="percent-number">75%</div>
+                                    </div>
+                                </div>
+                                <span class="skill-name">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bars (Web & Tool Skills) -->
+                    <div class="skills-column scroll-reveal" data-reveal="slide-left">
+                        <h3>Development & Tools</h3>
+                        <div class="linear-skills-container">
+                            <div class="linear-skill">
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3 / Bootstrap</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="95%"></div>
+                                </div>
+                            </div>
+
+                            <div class="linear-skill">
+                                <div class="skill-info">
+                                    <span>Node.js / Express.js</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="80%"></div>
+                                </div>
+                            </div>
+
+                            <div class="linear-skill">
+                                <div class="skill-info">
+                                    <span>MongoDB / MySQL</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="75%"></div>
+                                </div>
+                            </div>
+
+                            <div class="linear-skill">
+                                <div class="skill-info">
+                                    <span>Git / GitHub</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating/Tag Skills for digital marketing and others -->
+                <div class="additional-skills scroll-reveal" data-reveal="fade-in">
+                    <h3>Other Skills & Domains</h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag"><i class="fas fa-bullhorn"></i> Digital Marketing</span>
+                        <span class="skill-tag"><i class="fas fa-search"></i> SEO Basics</span>
+                        <span class="skill-tag"><i class="fab fa-instagram"></i> Social Media Marketing</span>
+                        <span class="skill-tag"><i class="fas fa-pen-nib"></i> Content Creation</span>
+                        <span class="skill-tag"><i class="fab fa-google"></i> Google Ads Basics</span>
+                        <span class="skill-tag"><i class="fas fa-envelope"></i> Email Marketing</span>
+                        <span class="skill-tag"><i class="fas fa-palette"></i>Influencer Marketing</span>
+                        <span class="skill-tag"><i class="fas fa-chalkboard-teacher"></i> Mentoring</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="experience-section container">
+            <h2 class="section-title scroll-reveal" data-reveal="slide-left">Timeline</h2>
+
+            <div class="timeline">
+                <!-- Timeline Item 1 (Experience) -->
+                <div class="timeline-item left scroll-reveal" data-reveal="slide-right">
+                    <div class="timeline-badge"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">2025 - Present</span>
+                        <h4 class="timeline-title">Technical Trainer</h4>
+                        <h5 class="timeline-subtitle">Innoware</h5>
+                        <p class="timeline-desc">
+                            Responsible for delivering high-impact technical training on Python, Web Development,
+                            full-stack technologies (MERN/Python), SQL, and Git. Mentored hundreds of students, guiding
+                            them through hands-on project creation and placement readiness preparation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 (Education) -->
+                <div class="timeline-item right scroll-reveal" data-reveal="slide-left">
+                    <div class="timeline-badge"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">Graduated</span>
+                        <h4 class="timeline-title">Bachelor of Engineering (B.E.)</h4>
+                        <h5 class="timeline-subtitle">Computer Science and Engineering</h5>
+                        <p class="timeline-desc">
+                            Sethu Institute of Technology. Acquired foundations of Computer Science, Algorithms,
+                            Databases, Software Engineering, and web application architectures.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 (Achievements / Milestones) -->
+                <div class="timeline-item left scroll-reveal" data-reveal="slide-right">
+                    <div class="timeline-badge"><i class="fas fa-award"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">Key Highlights</span>
+                        <h4 class="timeline-title">Trainer Milestones</h4>
+                        <h5 class="timeline-subtitle">Achievements at Innoware</h5>
+                        <ul class="timeline-list">
+                            <li>Conducted multiple workshops on MERN Stack Development.</li>
+                            <li>Trained & mentored students in completing industry-ready capstones.</li>
+                            <li>Integrated digital marketing modules with practical landing page creations.</li>
+                            <li>Guided students through backend architecture, API designing, and schema designs.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <!-- <section id="services" class="services-section">
+            <div class="container">
+                <h2 class="section-title scroll-reveal" data-reveal="slide-left">Services I Offer</h2>
+                
+                <div class="services-grid">
+                    Service 1
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fab fa-python"></i></div>
+                        <h3>Python Training</h3>
+                        <p>Comprehensive training from basic syntax to object-oriented programming, data structures, and automation scripting.</p>
+                    </div>
+
+                    Service 2
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3>Full Stack Training</h3>
+                        <p>End-to-end guidance covering HTML, CSS, JavaScript, dynamic frameworks, backend servers, and databases.</p>
+                    </div>
+
+                    Service 3
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fab fa-react"></i></div>
+                        <h3>MERN Stack Training</h3>
+                        <p>Specialized sessions on React.js, Node.js, Express, and MongoDB, building responsive SPAs with RESTful API integration.</p>
+                    </div>
+
+                    Service 4
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Digital Marketing</h3>
+                        <p>Training in SEO techniques, content strategy, email outreach campaigns, Google Ads basics, and social media analytics.</p>
+                    </div>
+
+                    Service 5
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Web Design</h3>
+                        <p>Creating highly functional, modern user interfaces with custom aesthetic variables, micro-animations, and responsiveness.</p>
+                    </div>
+
+                    Service 6
+                    <div class="service-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3>Project Mentorship</h3>
+                        <p>Step-by-step guidance for capstones, troubleshooting bugs, code reviews, and version control configurations.</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container">
+            <h2 class="section-title scroll-reveal" data-reveal="slide-left">Academic & Practice Projects</h2>
+
+            <!-- Filters -->
+            <div class="project-filters scroll-reveal" data-reveal="fade-in">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="python">Python & DB</button>
+                <button class="filter-btn" data-filter="webdev">MERN & Frontend</button>
+                <!-- <button class="filter-btn" data-filter="specialized">Marketing & Utilities</button> -->
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card scroll-reveal" data-category="python" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(135deg, #6C63FF, #00E5FF);">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Python + MySQL</span>
+                        <h3>Student Management System</h3>
+                        <p>A desktop application managing student registration, marks entry, and report card
+                            generations.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card scroll-reveal" data-category="webdev" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(135deg, #8B5CF6, #00E5FF);">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">React + Node.js</span>
+                        <h3>E-Commerce Website</h3>
+                        <p>A responsive shopping website with smooth cart states, product filtering, and interactive
+                            checkout screens.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <!-- <div class="project-card glass-card scroll-reveal" data-category="python" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #6C63FF, #8B5CF6);">
+                            <i class="fas fa-hospital-user"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Python + Database</span>
+                        <h3>Hospital Management System</h3>
+                        <p>Database management portal enabling scheduling of patient appointments, doctor availability, and billing.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 4 -->
+                <!-- <div class="project-card glass-card scroll-reveal" data-category="specialized" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #00E5FF, #8B5CF6);">
+                            <i class="fas fa-ad"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Digital Marketing / HTML</span>
+                        <h3>Marketing Landing Page</h3>
+                        <p>Highly optimized, fast-loading, SEO-structured landing page with dynamic form captures.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card scroll-reveal" data-category="webdev" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(135deg, #6C63FF, #8B5CF6);">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">HTML + CSS + JS</span>
+                        <h3>Portfolio Website</h3>
+                        <p>Fully responsive, custom animated portfolio site using glassmorphism and modern styling
+                            parameters.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card scroll-reveal" data-category="specialized" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(135deg, #8B5CF6, #00E5FF);">
+                            <i class="fas fa-cloud-sun"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">JavaScript API</span>
+                        <h3>Weather App</h3>
+                        <p>Retrieves climate readings via dynamic REST APIs with smooth visual response state shifts.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://subalakshmivj-arch.github.io/weatherapp/" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="https://github.com/subalakshmivj-arch/weatherapp" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <!-- <div class="project-card glass-card scroll-reveal" data-category="webdev" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #6C63FF, #00E5FF);">
+                            <i class="fas fa-sticky-note"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">MERN Stack</span>
+                        <h3>Notes Application</h3>
+                        <p>Secure note management app featuring markdown support, tag categories, and custom search options.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 8 -->
+                <!-- <div class="project-card glass-card scroll-reveal" data-category="webdev" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #8B5CF6, #6C63FF);">
+                            <i class="fas fa-hamburger"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">React.js Frontend</span>
+                        <h3>Food Ordering Website</h3>
+                        <p>Modern visual site featuring category menus, cart states, checkout processes, and responsive layouts.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 9 -->
+                <div class="project-card glass-card scroll-reveal" data-category="webdev" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(135deg, #00E5FF, #8B5CF6);">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Node.js + MongoDB</span>
+                        <h3>Blog Website</h3>
+                        <p>Web log system with dynamic article publishing, user comments, rich text editing, and clean
+                            dashboard.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <!-- <div class="project-card glass-card scroll-reveal" data-category="python" data-reveal="zoom-in">
+                    <div class="project-img-wrapper">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #6C63FF, #8B5CF6);">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Python Flask + SQL</span>
+                        <h3>Employee Management System</h3>
+                        <p>Administrative system facilitating employee profiling, shift planning, task allocations, and audits.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small ripple-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title scroll-reveal" data-reveal="slide-left">What My Students Say</h2>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar" style="background-color: #6C63FF;">AJ</div>
+                            <div>
+                                <h4>Amirtha</h4>
+                                <span class="testimonial-sub">Full Stack Web Development Student</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                           Iunoware provides excellent training and guidance. The teachers "Suba Lakshmi" explain concepts clearly and give individual attention when needed. They guide us step by step, which makes learning easy and practical. Overall, I am very satisfied with their teaching and support. Thank you ❤️
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar" style="background-color: #8B5CF6;">KP</div>
+                            <div>
+                                <h4>Saravanakumar P</h4>
+                                <span class="testimonial-sub">Full Stack Web Development Student</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            I had the opportunity to learn Full Stack Development under Ms. Suba Lakshmi at Iunoware Pvt. Ltd. Her teaching was clear, practical, and easy to understand. Real-time project examples and interactive sessions helped me build confidence and strengthen my technical skills. Her focus on industry best practices gave me a strong foundation in Full Stack Development. I highly recommend Iunoware Pvt. Ltd. and Suba Lakshmi ma'am to anyone looking to build a career in software development.
+
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass-card scroll-reveal" data-reveal="zoom-in">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar" style="background-color: #00E5FF;">RV</div>
+                            <div>
+                                <h4>Reva Devi G</h4>
+                                <span class="testimonial-sub">Mernstack</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            I learned Full Stack Development from Subalakshmi mam, and her teaching was very clear and easy to understand. She explained both frontend and backend concepts in a simple way with practical examples. Her guidance helped me gain confidence in building complete web applications. I am thankful for her support and Iunoware .
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section container">
+            <h2 class="section-title scroll-reveal" data-reveal="slide-left">Get In Touch</h2>
+
+            <div class="contact-grid">
+                <div class="contact-info scroll-reveal" data-reveal="slide-right">
+                    <h3>Let's Collaborate</h3>
+                    <p>Have questions about standard bootcamps, custom full-stack sessions, project advisory, or
+                        corporate programming workshops? Drop a line and let's build something great.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>subalakshmivj@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 7010856055</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="social-icons">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:subalakshmivj@gmail.com" class="social-icon" aria-label="Email"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container glass-card scroll-reveal" data-reveal="slide-left">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary ripple-btn submit-btn">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#home">Subalakshmi<span>.</span></a>
+                <p>Empowering students through project-based programming & digital training.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Timeline</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-row">
+                    <a href="https://www.linkedin.com/in/subalakshmi-eswaran-b1241a381/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/subalakshmivj-arch" target="_blank" rel="noopener" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/itsmaduraigirl?igsh=MXE2enA1MDkyM2Q1NQ==" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="mailto:subalakshmivj@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Subalakshmi. All Rights Reserved. Crafted with passion.</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK (loaded before custom script so emailjs global is ready) -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
